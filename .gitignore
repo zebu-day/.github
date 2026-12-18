@@ -1,0 +1,6 @@
+.claude/
+.TODO.md
+/_backup/
+.DS_Store
+.idea/
+*.iml
